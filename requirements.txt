@@ -1,0 +1,19 @@
+pypdf
+langchain
+langchain-community
+langchain-chroma
+langchain-openai
+langchain-ollama # For embeddings
+chromadb # Vector storage
+pytest
+boto3
+fastapi
+uvicorn
+pydantic
+psutil
+neo4j # Graph database
+spacy # NER extraction
+langchain-neo4j # LangChain Neo4j integration
+python-dotenv # Load environment variables from .env file
+tqdm # Progress bars for long-running operations
+numpy # For semantic similarity calculations in Graph RAG
